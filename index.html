@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Sapeiya | Cybersecurity Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Sahil Sapeiya, a B.Tech CSE student passionate about ethical hacking, malware analysis, and quantum cryptography.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <canvas id="bg-canvas"></canvas>
+    <div class="cyber-grid"></div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#hero" class="logo">&lt;/Sahil&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#timeline">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content reveal">
+                <p class="sys-msg">> SYSTEM.INIT("USER_PROFILE");</p>
+                <h1 class="glitch" data-text="Sahil Sapeiya">Sahil Sapeiya</h1>
+                <h2 class="typing-container">
+                    <span class="typing-text"></span><span class="cursor">_</span>
+                </h2>
+                <p class="tagline">Passionate about cybersecurity, malware analysis, penetration testing and emerging
+                    quantum-secure technologies.</p>
+                <div class="cta-group">
+                    <a href="#projects" class="cyber-btn primary-btn">
+                        <span class="btn-glitch"></span>
+                        <span class="btn-content"><i class="fas fa-terminal"></i> View Projects</span>
+                    </a>
+                    <a href="#contact" class="cyber-btn secondary-btn">
+                        <span class="btn-glitch"></span>
+                        <span class="btn-content"><i class="fas fa-envelope"></i> Contact Me</span>
+                    </a>
+                    <a href="#download-resume" class="cyber-btn secondary-btn">
+                        <span class="btn-glitch"></span>
+                        <span class="btn-content"><i class="fas fa-file-alt"></i> Resume</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-graphic reveal">
+                <div class="shield-container">
+                    <i class="fas fa-shield-alt shield-icon"></i>
+                    <div class="rings">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <h2 class="section-title reveal"><span class="neon-text">01.</span> About Me</h2>
+            <div class="about-container reveal">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="term-btn close"></div>
+                        <div class="term-btn minimize"></div>
+                        <div class="term-btn maximize"></div>
+                        <div class="term-title">sahil@kali:~</div>
+                    </div>
+                    <div class="terminal-body">
+                        <p><span class="prompt">sahil@kali:~$</span> cat summary.txt</p>
+                        <p class="term-output">
+                            I am a highly motivated <strong>B.Tech CSE student at Lovely Professional
+                                University</strong> with a focus on offensive security and cryptography. I bring a
+                            problem-solving mindset and a continuous learning attitude to the ever-evolving field of
+                            infosec.<br><br>
+                            My primary interests lie in <strong>ethical hacking, penetration testing, and malware
+                                analysis</strong>. Additionally, I conduct dedicated research work in <strong>Quantum
+                                Cryptography</strong>, exploring post-quantum security algorithms and communication
+                            protocols.<br><br>
+                            I actively participate in CTF events and hackathons to continuously hone my skills and stay
+                            sharp against emerging threats.
+                        </p>
+                        <p><span class="prompt">sahil@kali:~$</span> <span class="blink">_</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title reveal"><span class="neon-text">02.</span> Technical Arsenal</h2>
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skill-card reveal">
+                    <div class="card-icon"><i class="fas fa-code"></i></div>
+                    <h3>Languages</h3>
+                    <ul class="skill-list">
+                        <li><span>Python</span>
+                            <div class="skill-bar">
+                                <div class="fill" style="width: 90%;"></div>
+                            </div>
+                        </li>
+                        <li><span>C++</span>
+                            <div class="skill-bar">
+                                <div class="fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+                        <li><span>Shell Scripting</span>
+                            <div class="skill-bar">
+                                <div class="fill" style="width: 75%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Cybersecurity Tools -->
+                <div class="skill-card reveal" style="transition-delay: 100ms;">
+                    <div class="card-icon"><i class="fas fa-user-secret"></i></div>
+                    <h3>Cybersecurity Tools</h3>
+                    <ul class="skill-tags">
+                        <li class="tag">Kali Linux</li>
+                        <li class="tag">Nmap</li>
+                        <li class="tag">Wireshark</li>
+                        <li class="tag">Aircrack-ng</li>
+                    </ul>
+                </div>
+                <!-- Platforms -->
+                <div class="skill-card reveal" style="transition-delay: 200ms;">
+                    <div class="card-icon"><i class="fab fa-linux"></i></div>
+                    <h3>Platforms</h3>
+                    <div class="platform-icons">
+                        <div class="plat-item"><i class="fab fa-linux"></i>
+                            <p>Linux</p>
+                        </div>
+                        <div class="plat-item"><i class="fab fa-ubuntu"></i>
+                            <p>Ubuntu</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-card reveal" style="transition-delay: 300ms;">
+                    <div class="card-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Soft Skills</h3>
+                    <ul class="skill-tags alternative">
+                        <li class="tag">Problem Solving</li>
+                        <li class="tag">Team Player</li>
+                        <li class="tag">Adaptability</li>
+                        <li class="tag">Continuous Learner</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title reveal"><span class="neon-text">03.</span> Featured Projects</h2>
+            <div class="projects-container">
+                <!-- Project 1 -->
+                <div class="project-card reveal">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-folder-open folder-icon"></i>
+                            <span class="date-badge">Aug 2025</span>
+                            <div class="project-links">
+                                <a href="https://github.com/RSahilSapeiya/Research-Paper-Cyber-Security" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Research on Quantum Cryptography</h3>
+                        <p class="project-desc">
+                            In-depth analysis of QKD (Quantum Key Distribution) protocols such as BB84. Evaluated the
+                            impact of quantum computing on classical cryptography, focusing primarily on post-quantum
+                            security and real-world implementation challenges.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Quantum Algorithms</li>
+                            <li>BB84 Protocol</li>
+                            <li>Applied Cryptography</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card reveal" style="transition-delay: 100ms;">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-folder-open folder-icon"></i>
+                            <span class="date-badge">July 2024</span>
+                            <div class="project-links">
+                                <a href="https://github.com/RSahilSapeiya/File-Organizer" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Python File Organizer</h3>
+                        <p class="project-desc">
+                            A productivity tool script developed to automate the sorting and management of files in
+                            cluttered directories. Utilized `os` and `shutil` modules to dynamically categorize files
+                            based on extensions, streamlining workflow and system organization.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Python</li>
+                            <li>OS Module</li>
+                            <li>Automation</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card reveal" style="transition-delay: 200ms;">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-folder-open folder-icon"></i>
+                            <span class="date-badge">Jan 2024</span>
+                            <div class="project-links">
+                                <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Arduino Automated Fan Regulator</h3>
+                        <p class="project-desc">
+                            An embedded systems project implementing temperature-based fan speed automation. The system
+                            dynamically reads ambient temperature and adjusts the PWM signal to the fan, optimizing
+                            energy consumption and thermal control.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Arduino</li>
+                            <li>C++</li>
+                            <li>Embedded Systems</li>
+                            <li>Sensors</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dual Section: Achievements & Certifications -->
+        <div class="dual-section">
+            <section id="achievements" class="section half-section">
+                <h2 class="section-title reveal"><span class="neon-text">04.</span> Achievements</h2>
+                <ul class="achievement-list reveal">
+                    <li>
+                        <i class="fas fa-trophy highlight"></i>
+                        <div class="achieve-text" style="width: 100%;">
+                            <strong style="display: flex; justify-content: space-between; align-items: start;">IEEE Conference <span class="date-badge">Aug 2025</span></strong>
+                            <span>Presented research paper on emerging security protocols.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-flag highlight"></i>
+                        <div class="achieve-text" style="width: 100%;">
+                            <strong style="display: flex; justify-content: space-between; align-items: start;">Nullcon CTF <span class="date-badge">Mar 2025</span></strong>
+                            <span>Participated in global level Capture The Flag competition.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-laptop-code highlight"></i>
+                        <div class="achieve-text" style="width: 100%;">
+                            <strong style="display: flex; justify-content: space-between; align-items: start;">University Hackathon <span class="date-badge">Apr 2025</span></strong>
+                            <span>Participated and developed innovative security solutions.</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="certifications" class="section half-section">
+                <h2 class="section-title reveal"><span class="neon-text">05.</span> Certifications</h2>
+                <div class="cert-grid">
+                    <a href="https://ibb.co/DfSSdc1B" target="_blank" class="cert-item reveal">
+                        <i class="fas fa-certificate cert-icon"></i>
+                        <span style="flex: 1;">Ethical Hacking Certification</span>
+                        <span class="date-badge">Mar 2024</span>
+                    </a>
+                    <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-cfd3b7a1-c3e1-4998-8304-4f92c3de6462.pdf" target="_blank" class="cert-item reveal" style="transition-delay: 100ms;">
+                        <i class="fas fa-user-shield cert-icon"></i>
+                        <span style="flex: 1;">Cyber Security Course</span>
+                        <span class="date-badge">Jan 2024</span>
+                    </a>
+                    <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-42690209-c248-42bf-b007-288460e8b225.pdf" target="_blank" class="cert-item reveal" style="transition-delay: 200ms;">
+                        <i class="fab fa-python cert-icon"></i>
+                        <span style="flex: 1;">Python Bootcamp</span>
+                        <span class="date-badge">Sept 2023</span>
+                    </a>
+                    <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs117/Course/NPTEL25CS117S55870039510790511.pdf" target="_blank" class="cert-item reveal" style="transition-delay: 300ms;">
+                        <i class="fas fa-user-lock cert-icon"></i>
+                        <span style="flex: 1;">NPTEL Privacy and Security</span>
+                        <span class="date-badge">Nov 2025</span>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <!-- Education Timeline -->
+        <section id="timeline" class="section">
+            <h2 class="section-title reveal"><span class="neon-text">06.</span> Education Target</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Lovely Professional University</h3>
+                        <h4>B.Tech in Computer Science Engineering</h4>
+                        <p class="timeline-date">Since August 2023</p>
+                        <p>Focusing on foundational computer science principles, advanced programming, cryptography, and
+                            network security.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Army Public School</h3>
+                        <h4>Intermediate</h4>
+                        <p class="timeline-date">April 2019 - March 2020</p>
+                        <p>Developed early analytical skills and a strong background in mathematics and sciences.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Army Public School</h3>
+                        <h4>Matriculation</h4>
+                        <p class="timeline-date">April 2021 - March 2022</p>
+                        <p>Built a solid foundation for future technical studies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title reveal"><span class="neon-text">07.</span> Establish Connection</h2>
+            <p class="contact-subtitle reveal">My inbox is always open. Whether you have a question or just want to say
+                hi, I'll try my best to get back to you!</p>
+            <div class="contact-links reveal">
+                <a href="mailto:rsahilsapeiya@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email Me</span>
+                </a>
+                <a href="http://www.linkedin.com/in/sahil-sapeiya-3a846a289" target="_blank" class="contact-card">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/RSahilSapeiya" target="_blank" class="contact-card">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="tel:7807443995" class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>Call Me</span>
+                </a>
+            </div>
+            <div id="download-resume" class="resume-container reveal" style="text-align: center; margin-top: 3rem;">
+                <a href="sahil_uploaded_cv.pdf" target="_blank" class="cyber-btn primary-btn">
+                    <span class="btn-glitch"></span>
+                    <span class="btn-content"><i class="fas fa-file-download"></i> Download Resume</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed & Built by <span class="neon-text">Sahil Sapeiya</span></p>
+        <p class="footer-sub">© 2026 All Rights Reserved | System Secure</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
